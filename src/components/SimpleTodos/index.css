@@ -1,0 +1,25 @@
+.app-container {
+  min-height: 100vh;
+  background-color: #ffc2a0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.todos-container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 400px;
+}
+
+.heading {
+  color: #000000;
+  font-family: 'Roboto';
+  text-align: center;
+}
+
+.todos-list {
+  list-style-type: none;
+  padding-left: 0;
+}
