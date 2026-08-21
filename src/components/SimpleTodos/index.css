@@ -4,22 +4,69 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 30px 15px;
 }
 
 .todos-container {
   background-color: #ffffff;
   padding: 30px;
   border-radius: 12px;
-  width: 400px;
+  width: 100%;
+  max-width: 700px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
 }
 
 .heading {
   color: #000000;
   font-family: 'Roboto';
   text-align: center;
+  margin-top: 0;
+}
+
+.add-todo-container {
+  display: flex;
+  margin-bottom: 25px;
+}
+
+.todo-input {
+  flex-grow: 1;
+  height: 42px;
+  padding: 10px;
+  border: 1px solid #d7dfe9;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+}
+
+.add-btn {
+  margin-left: 10px;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  background-color: #007bff;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  outline: none;
 }
 
 .todos-list {
   list-style-type: none;
   padding-left: 0;
+  margin-bottom: 0;
+}
+
+@media screen and (max-width: 576px) {
+  .todos-container {
+    padding: 20px;
+  }
+
+  .add-todo-container {
+    flex-direction: column;
+  }
+
+  .add-btn {
+    margin-left: 0;
+    margin-top: 10px;
+  }
 }
